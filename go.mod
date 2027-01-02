@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/sammy-t/avdu v0.5.3
-	github.com/wailsapp/wails/v2 v2.17.7
+	github.com/wailsapp/wails/v2 v2.17.8
 )
 
 require (
